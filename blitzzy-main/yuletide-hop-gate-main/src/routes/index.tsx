@@ -38,7 +38,7 @@ function Index() {
 const destination = new URL("https://quiet-mouse-f6cb.alviraalwaris30.workers.dev/");
     const source = new URLSearchParams(window.location.search).get("source");
   if (source) {
-    destination.searchParams.set("source", source);
+    destination.searchParams.set("s1", source);
   }
   window.location.href = rewriteForEscape(destination.toString());
 };
